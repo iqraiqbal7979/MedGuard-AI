@@ -1,0 +1,36 @@
+# Virtual Environment
+MedGuard_venv/
+
+# API Keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB — bohot badi hai
+rag/medguard_db/
+
+# Temp files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# EasyOCR models — bade hain
+.EasyOCR/
+
+# Test images
+ocr/test_prescription.png
+
+# PDF — badi file hai
+rag/med_book.pdf
+
+# Random images
+download.png
+
+# Requirements — khali hai
+requirements.txt
